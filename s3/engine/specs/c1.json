@@ -1,0 +1,52 @@
+{
+ "id": "s3-c1",
+ "duration": 7.5,
+ "theme": "dark",
+ "els": [
+  {
+   "k": "hd",
+   "t": 0,
+   "text": "Today 11:02 PM"
+  },
+  {
+   "k": "thread",
+   "t": 0,
+   "msgs": [
+    {
+     "from": "them",
+     "t": 0,
+     "text": "can you call me when you're free?"
+    },
+    {
+     "dots": true,
+     "t": 3.6,
+     "until": 4.4
+    },
+    {
+     "from": "them",
+     "t": 4.4,
+     "text": "what's the wifi password again \ud83d\ude2d"
+    }
+   ],
+   "top": 560
+  },
+  {
+   "k": "cap",
+   "t": 0.35,
+   "until": 4.4,
+   "top": 1080,
+   "text": "me, rereading every text I've sent since 2019"
+  },
+  {
+   "k": "cap",
+   "t": 5.2,
+   "top": 1120,
+   "text": "the 4 minutes in between \ud83d\udc80"
+  },
+  {
+   "k": "lbl",
+   "t": 0,
+   "text": "pov"
+  }
+ ]
+}

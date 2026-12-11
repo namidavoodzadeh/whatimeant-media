@@ -1,0 +1,52 @@
+{
+ "id": "s3-c2",
+ "duration": 7.5,
+ "theme": "light",
+ "els": [
+  {
+   "k": "hd",
+   "t": 0,
+   "text": "Today 9:14 AM"
+  },
+  {
+   "k": "thread",
+   "t": 0,
+   "msgs": [
+    {
+     "from": "them",
+     "t": 0,
+     "text": "we should talk about last night"
+    },
+    {
+     "dots": true,
+     "t": 3.6,
+     "until": 4.4
+    },
+    {
+     "from": "them",
+     "t": 4.4,
+     "text": "you were SO funny. do the duck voice again \ud83d\ude02"
+    }
+   ],
+   "top": 560
+  },
+  {
+   "k": "cap",
+   "t": 0.35,
+   "until": 4.4,
+   "top": 1080,
+   "text": "me, drafting an apology for every word I said"
+  },
+  {
+   "k": "cap",
+   "t": 5.4,
+   "top": 1120,
+   "text": "the duck voice stays \ud83e\udd86"
+  },
+  {
+   "k": "lbl",
+   "t": 0,
+   "text": "pov"
+  }
+ ]
+}

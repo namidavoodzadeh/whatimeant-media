@@ -1,0 +1,67 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+/*FONTS*/
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;-webkit-font-smoothing:antialiased}
+#app{position:absolute;inset:0;font-family:Inter,'Noto Color Emoji',sans-serif;overflow:hidden}
+.light{--bg:#FBF3E8;--ink:#173E40;--mute:#586A6B;--them:#ECE6DE;--themt:#1C1C1E;--line:#E6DCCD}
+.dark{--bg:#0B1718;--ink:#FFF2DE;--mute:#8FA3A3;--them:#22302F;--themt:#F2EDE6;--line:#1C2B2C}
+#app{background:var(--bg);color:var(--ink)}
+.glow{position:absolute;inset:0;background:radial-gradient(60% 40% at 30% 18%,rgba(255,246,228,.9),transparent 70%)}
+.dark .glow{background:radial-gradient(60% 40% at 30% 18%,rgba(70,130,128,.22),transparent 70%)}
+.hook{position:absolute;left:70px;right:150px;top:232px;background:linear-gradient(170deg,#FFF6E8,#FBEBD3);color:#173E40;border-radius:30px;padding:30px 38px;font:800 62px/1.12 Manrope,'Noto Color Emoji';letter-spacing:-.02em;box-shadow:0 18px 44px rgba(0,0,0,.18)}
+.hd{position:absolute;left:70px;right:150px;top:500px;text-align:center;font:600 28px Inter;color:var(--mute)}
+.thread{position:absolute;left:70px;right:150px;top:520px;display:flex;flex-direction:column}
+.b{max-width:700px;font:500 54px/1.26 Inter,'Noto Color Emoji';padding:24px 34px;border-radius:44px;margin:8px 0;box-shadow:0 8px 22px rgba(0,0,0,.08)}
+.them{align-self:flex-start;background:var(--them);color:var(--themt);transform-origin:10% 100%}
+.me{align-self:flex-end;background:linear-gradient(180deg,#1E90FF,#0A7CF0);color:#fff;transform-origin:90% 100%}
+.big{max-width:860px;font-size:84px;padding:24px 48px;border-radius:56px}
+.dots{align-self:flex-start;background:var(--them);border-radius:40px;padding:26px 32px;margin:8px 0;display:flex;gap:12px}
+.dots i{width:16px;height:16px;border-radius:50%;background:var(--mute);display:block}
+.opts{position:absolute;left:70px;right:150px;top:900px}
+.opt{display:flex;align-items:center;gap:26px;background:rgba(255,255,255,.75);border:3px solid var(--line);border-radius:30px;padding:30px 34px;margin-bottom:24px;font:600 54px Inter,'Noto Color Emoji';color:#173E40}
+.dark .opt{background:#132223;color:#FFF2DE}
+.opt .k{width:76px;height:76px;flex:none;border-radius:50%;background:#173E40;color:#FFF2DE;display:flex;align-items:center;justify-content:center;font:800 36px Manrope}
+.opt.win{border-color:#E8875E;background:#F6BE9E;color:#173E40}
+.cd{position:absolute;left:0;right:80px;top:1370px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.cd .n{font:800 110px Manrope;color:#E8875E;line-height:1}
+.cd .l{font:700 34px Manrope;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.cap{position:absolute;left:70px;right:150px;top:980px;font:800 76px/1.12 Manrope,'Noto Color Emoji';letter-spacing:-.02em;color:var(--ink);text-wrap:balance}
+.card{position:absolute;left:70px;right:150px;top:880px;background:linear-gradient(170deg,#F6BE9E,#EFA57F);color:#173E40;border-radius:36px;padding:38px 44px;box-shadow:0 28px 60px rgba(0,0,0,.22)}
+.card .lab{font:800 30px Manrope;letter-spacing:.06em;text-transform:uppercase;opacity:.75;margin-bottom:14px}
+.card .q{font:500 70px/1.14 Newsreader,'Noto Color Emoji'}
+.card .src{font:600 28px Inter;opacity:.7;margin-top:22px}
+.end{position:absolute;inset:0;background:radial-gradient(90% 70% at 30% 30%,#1F4C4E,#173E40 55%,#10302F);color:#FFF2DE}
+.end .t{position:absolute;left:80px;right:150px;top:640px;font:500 80px/1.14 Newsreader,'Noto Color Emoji';text-wrap:balance}
+.end .sig{position:absolute;left:80px;top:1360px;font:600 60px Caveat;color:#F2B18D}
+.lbl{position:absolute;left:70px;top:1480px;font:700 26px Manrope;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);border:2px solid var(--line);border-radius:22px;padding:8px 18px}
+</style></head><body><div id="app"></div><script>
+const S=window.SPEC;
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const spr=x=>{if(x<=0)return 0;if(x>=1.6)return 1;return 1-Math.exp(-6.2*x)*Math.cos(8.6*x)};
+const eo=x=>1-Math.pow(1-cl(x),3);
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function pop(t,t0){const p=spr((t-t0)/.45);return `opacity:${cl((t-t0)/.1).toFixed(2)};transform:scale(${(.85+.15*Math.min(p,1.05)).toFixed(3)})`}
+function rise(t,t0){const p=eo((t-t0)/.4);return `opacity:${p.toFixed(2)};transform:translateY(${((1-p)*30).toFixed(1)}px)`}
+window.renderAt=function(t){
+ const a=document.getElementById('app');a.className=S.theme||'light';let h='<div class="glow"></div>';
+ const on=e=>t>=e.t&&(e.until==null||t<e.until);
+ for(const e of S.els){if(!on(e))continue;
+  if(e.k==='hook')h+=`<div class="hook" style="${e.t<.05?'':rise(t,e.t)}">${esc(e.text)}</div>`;
+  if(e.k==='hd')h+=`<div class="hd">${esc(e.text)}</div>`;
+  if(e.k==='thread'){h+=`<div class="thread" style="top:${e.top||520}px">`;
+    for(const m of e.msgs){if(t<m.t)continue;
+      if(m.dots){if(t<m.until){const ph=t*6;h+=`<div class="dots">${[0,1,2].map(i=>`<i style="opacity:${(.35+.65*Math.max(0,Math.sin(ph-i*.9))).toFixed(2)}"></i>`).join('')}</div>`}continue}
+      h+=`<div class="b ${m.from} ${m.big?'big':''}" style="${m.t<.05?'':pop(t,m.t)}">${esc(m.text)}</div>`}
+    h+='</div>'}
+  if(e.k==='opts'){h+=`<div class="opts" style="top:${e.top||900}px">`;e.items.forEach((it,i)=>{const t0=e.t+i*(e.gap||.3);if(t<t0)return;
+     const win=e.win!=null&&e.win_t!=null&&t>=e.win_t&&i===e.win;const dim=e.win_t!=null&&t>=e.win_t&&i!==e.win;
+     h+=`<div class="opt ${win?'win':''}" style="${rise(t,t0)}${dim?';opacity:.45':''}"><span class="k">${'ABC'[i]}</span>${esc(it)}</div>`});h+='</div>'}
+  if(e.k==='cd'){const left=Math.ceil(e.until-t);h+=`<div class="cd"><div class="n" style="${pop(t,e.until-left)}">${left}</div><div class="l">${esc(e.text||'pause & pick')}</div></div>`}
+  if(e.k==='cap')h+=`<div class="cap" style="top:${e.top||980}px;${rise(t,e.t)}">${esc(e.text)}</div>`;
+  if(e.k==='card')h+=`<div class="card" style="top:${e.top||880}px;${pop(t,e.t)}"><div class="lab">${esc(e.lab)}</div><div class="q">${esc(e.text)}</div>${e.src?`<div class="src">${esc(e.src)}</div>`:''}</div>`;
+  if(e.k==='end'){const r=eo((t-e.t)/.5)*2300;h+=`<div class="end" style="clip-path:circle(${r.toFixed(0)}px at 540px 1100px)"><div class="t" style="${rise(t,e.t+.25)}">${esc(e.text).replace(/\n/g,'<br>')}</div><div class="sig" style="${rise(t,e.t+.6)}">— what I meant to say</div></div>`}
+  if(e.k==='lbl')h+=`<div class="lbl">${esc(e.text)}</div>`;
+ }
+ a.innerHTML=h;
+};
+</script></body></html>

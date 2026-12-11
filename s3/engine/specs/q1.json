@@ -1,0 +1,81 @@
+{
+ "id": "s3-q1",
+ "duration": 11.5,
+ "theme": "light",
+ "els": [
+  {
+   "k": "hook",
+   "t": 0,
+   "until": 9.0,
+   "text": "what does this text actually mean? \ud83e\udd14"
+  },
+  {
+   "k": "hd",
+   "t": 0,
+   "until": 9.0,
+   "text": "Today 6:41 PM"
+  },
+  {
+   "k": "thread",
+   "t": 0,
+   "until": 9.0,
+   "msgs": [
+    {
+     "from": "me",
+     "t": 0,
+     "text": "running 20 min late, sorry!!"
+    },
+    {
+     "dots": true,
+     "t": 0.2,
+     "until": 0.7
+    },
+    {
+     "from": "them",
+     "t": 0.7,
+     "text": "k.",
+     "big": true
+    }
+   ],
+   "top": 560
+  },
+  {
+   "k": "opts",
+   "t": 1.5,
+   "gap": 0.35,
+   "until": 5.6,
+   "items": [
+    "okay, no big deal",
+    "I'm annoyed",
+    "they're driving"
+   ],
+   "top": 915
+  },
+  {
+   "k": "cd",
+   "t": 2.6,
+   "until": 5.6,
+   "text": "pause & pick"
+  },
+  {
+   "k": "card",
+   "t": 5.6,
+   "until": 9.0,
+   "lab": "plot twist: the period",
+   "text": "In a study, one-word texts ending in a period read as less sincere.",
+   "src": "Gunraj et al., Binghamton University, 2016",
+   "top": 980
+  },
+  {
+   "k": "lbl",
+   "t": 0,
+   "until": 9.0,
+   "text": "example"
+  },
+  {
+   "k": "end",
+   "t": 9.0,
+   "text": "so... which one\ndid you pick? \ud83d\udc47"
+  }
+ ]
+}

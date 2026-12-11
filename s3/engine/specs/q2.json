@@ -1,0 +1,79 @@
+{
+ "id": "s3-q2",
+ "duration": 12,
+ "theme": "light",
+ "els": [
+  {
+   "k": "hook",
+   "t": 0,
+   "until": 9.6,
+   "text": "they texted this. what's coming? \ud83d\ude33"
+  },
+  {
+   "k": "hd",
+   "t": 0,
+   "until": 9.6,
+   "text": "Today 2:08 PM"
+  },
+  {
+   "k": "thread",
+   "t": 0,
+   "until": 9.6,
+   "msgs": [
+    {
+     "from": "them",
+     "t": 0,
+     "text": "we need to talk.",
+     "big": true
+    },
+    {
+     "dots": true,
+     "t": 5.6,
+     "until": 6.3
+    },
+    {
+     "from": "them",
+     "t": 6.3,
+     "text": "...about dinner. tacos or pasta? \ud83c\udf2e\ud83c\udf5d"
+    }
+   ],
+   "top": 560
+  },
+  {
+   "k": "opts",
+   "t": 1.0,
+   "gap": 0.35,
+   "until": 5.6,
+   "items": [
+    "something serious",
+    "dinner plans",
+    "news about family"
+   ],
+   "top": 900
+  },
+  {
+   "k": "cd",
+   "t": 2.6,
+   "until": 5.6,
+   "text": "pause & pick"
+  },
+  {
+   "k": "cap",
+   "t": 7.2,
+   "until": 9.6,
+   "top": 1100,
+   "text": "same words. very different first read."
+  },
+  {
+   "k": "lbl",
+   "t": 0,
+   "until": 9.6,
+   "text": "example"
+  },
+  {
+   "k": "end",
+   "t": 9.6,
+   "text": "what did you\nguess? \ud83d\udc47"
+  }
+ ]
+}

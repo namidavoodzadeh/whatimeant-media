@@ -1,0 +1,38 @@
+{
+ "id": "s3-b1",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "3 tiny things that change how your texts sound",
+   "sub": "(and the research behind them) \ud83d\udc49"
+  },
+  {
+   "kind": "fact",
+   "n": "1 \u00b7 the period",
+   "a": "ok.",
+   "b": "ok",
+   "text": "One-word texts ending in a period were rated less sincere.",
+   "src": "Gunraj et al., Binghamton University, 2016"
+  },
+  {
+   "kind": "fact",
+   "n": "2 \u00b7 the exclamation mark",
+   "a": "sure.",
+   "b": "sure!",
+   "text": "The same team found an exclamation mark reads as more sincere.",
+   "src": "Binghamton follow-up, reported 2015 (unpublished)"
+  },
+  {
+   "kind": "fact",
+   "n": "3 \u00b7 sarcasm doesn't travel",
+   "a": "great.",
+   "b": "\ud83c\udf99\ufe0f 0:03",
+   "text": "Over email, tone was read right about 56% of the time. By voice, about 75%.",
+   "src": "Kruger, Epley et al., 2005 (one experiment, 30 pairs)"
+  },
+  {
+   "kind": "end",
+   "title": "send this to someone you text every day"
+  }
+ ]
+}
