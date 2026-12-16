@@ -1,0 +1,9 @@
+{"id":"s3-q5","duration":12,"theme":"light","els":[
+{"k":"hook","t":0,"until":9.6,"text":"you got this text. what's coming? 👀"},
+{"k":"hd","t":0,"until":9.6,"text":"Today 4:26 PM"},
+{"k":"thread","t":0,"until":9.6,"msgs":[{"from":"them","t":0,"text":"are you free later?","big":true},{"dots":true,"t":5.6,"until":6.3},{"from":"them","t":6.3,"text":"...to help me carry a couch. snacks included 🛋️🍪"}],"top":560},
+{"k":"opts","t":1.0,"gap":0.35,"until":5.6,"items":["a date","a favor","bad news"],"top":900},
+{"k":"cd","t":2.6,"until":5.6,"text":"pause & pick"},
+{"k":"cap","t":7.2,"until":9.6,"top":1100,"text":"four words. three first guesses."},
+{"k":"lbl","t":0,"until":9.6,"text":"example"},
+{"k":"end","t":9.6,"text":"what did you\nguess? 👇"}]}
