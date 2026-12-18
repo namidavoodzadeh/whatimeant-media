@@ -1,0 +1,6 @@
+{"id":"s3-b5","slides":[
+{"kind":"cover","title":"3 studies on how a text lands","sub":"(punctuation, emoji, speed) 👉"},
+{"kind":"fact","n":"1 · the period","a":"Okay.","b":"Okay","text":"In a study of 126 students, one-word replies ending in a period were rated less sincere than the same reply without one.","src":"Gunraj et al., Computers in Human Behavior, 2016"},
+{"kind":"fact","n":"2 · the emoji","a":"sounds good","b":"sounds good 🙂","text":"In an experiment with 260 adults, partners who used emojis were rated more responsive than partners who sent text alone.","src":"Huh, PLOS One, 2025"},
+{"kind":"fact","n":"3 · the speed","a":"8 sec","b":"40 sec","text":"In a scripted online-chat experiment, a quick reply helped only when it answered what was asked.","src":"Lew, Walther, Pang & Shin, J. Computer-Mediated Communication, 2018"},
+{"kind":"end","title":"send this to a friend you text often"}]}
