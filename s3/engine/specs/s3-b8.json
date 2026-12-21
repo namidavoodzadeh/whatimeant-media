@@ -1,0 +1,38 @@
+{
+ "id": "s3-b8",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "3 findings from 1 paper on knowing when to stop talking",
+   "sub": "(and when the other person wants to) 👉"
+  },
+  {
+   "kind": "fact",
+   "n": "1 · the urge",
+   "a": "66.5%",
+   "b": "felt a point they were ready to end",
+   "text": "In a survey of 806 people about a recent conversation with a close person, 66.51% said there was a point when they felt ready for it to end. In a lab study of 252 people talking with a stranger, 68.65% did.",
+   "src": "Mastroianni, Gilbert, Cooney & Wilson, PNAS, 2021"
+  },
+  {
+   "kind": "fact",
+   "n": "2 · the timing",
+   "a": "almost never ended",
+   "b": "when both wanted it to",
+   "text": "The authors report that conversations 'almost never ended when both conversants wanted them to and rarely ended when even one conversant wanted them to.'",
+   "src": "Mastroianni, Gilbert, Cooney & Wilson, PNAS, 2021"
+  },
+  {
+   "kind": "fact",
+   "n": "3 · the guess",
+   "a": "off by 64%",
+   "b": "of the talk's length",
+   "text": "In the lab study, people's guesses of when their partner wanted to end were off by 9.38 minutes on average, 63.84% of the conversation's length. In the survey, estimates differed from the actual by a median of 33.33%.",
+   "src": "Mastroianni, Gilbert, Cooney & Wilson, PNAS, 2021"
+  },
+  {
+   "kind": "end",
+   "title": "send this to a friend you talk to often"
+  }
+ ]
+}
