@@ -1,0 +1,29 @@
+{
+ "id": "s3-s3",
+ "duration": 16,
+ "theme": "light",
+ "els": [
+  {"k": "hook", "t": 0, "text": "effective communication for roommates"},
+  {"k": "hd", "t": 0, "until": 6.9, "text": "TAKE 1 · without knowing"},
+  {"k": "thread", "t": 0, "until": 6.9, "top": 570, "msgs": [
+    {"from": "me", "t": 0.4, "text": "so about the fridge"},
+    {"dots": true, "t": 1.2, "until": 1.9},
+    {"from": "them", "t": 1.9, "text": "which part"},
+    {"from": "them", "t": 2.6, "text": "the cheese was a gift to myself"},
+    {"from": "them", "t": 3.3, "text": "it has a name now"},
+    {"from": "them", "t": 4.0, "text": "I'll buy you a cheese"}
+  ]},
+  {"k": "cap", "t": 4.8, "until": 6.9, "top": 1300, "text": "me, asking nicely 🧀"},
+  {"k": "hd", "t": 7.0, "text": "TAKE 2 · they’d already told me"},
+  {"k": "card", "t": 7.1, "until": 9.4, "top": 640, "lab": "what they'd told me", "text": "“so about…” puts me on guard. say the ask first, keep it short."},
+  {"k": "thread", "t": 9.4, "top": 570, "msgs": [
+    {"from": "me", "t": 9.5, "text": "could I get one fridge shelf? any shelf works 🧀"},
+    {"dots": true, "t": 10.3, "until": 10.9},
+    {"from": "them", "t": 10.9, "text": "YES. middle one"},
+    {"from": "them", "t": 11.6, "text": "I'll label mine in cursive"}
+  ]},
+  {"k": "cap", "t": 12.3, "top": 1240, "text": "same ask. zero cheese war."},
+  {"k": "end", "t": 13.8, "text": "know how they read it\nbefore you send it"},
+  {"k": "lbl", "t": 0, "text": "example"}
+ ]
+}

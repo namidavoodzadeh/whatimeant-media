@@ -1,0 +1,38 @@
+{
+ "id": "s3-b9",
+ "slides": [
+  {
+   "kind": "cover",
+   "title": "3 findings from 1 paper on asking questions",
+   "sub": "(in text chats and speed dates) 👉"
+  },
+  {
+   "kind": "fact",
+   "n": "1 · the link",
+   "a": "ask more",
+   "b": "and you are liked more",
+   "text": "The authors report that 'people who ask more questions are better liked' in studies of text chats (398 people in one study, 338 in another), and that the effect of question-asking on liking is causal.",
+   "src": "Huang, Yeomans, Brooks, Minson & Gino, JPSP, 2017"
+  },
+  {
+   "kind": "fact",
+   "n": "2 · the dates",
+   "a": "more questions",
+   "b": "more second dates",
+   "text": "In a speed-dating study of 110 people on four-minute dates, the authors report that 'speed daters who ask more questions get more second dates.'",
+   "src": "Huang, Yeomans, Brooks, Minson & Gino, JPSP, 2017"
+  },
+  {
+   "kind": "fact",
+   "n": "3 · the blind spot",
+   "a": "not expected",
+   "b": "the effect of asking",
+   "text": "The authors write that people do not expect the amount of questions they ask to influence others' perceptions. Third-party observers (612 people) who read the transcripts did not like the question-askers any more.",
+   "src": "Huang, Yeomans, Brooks, Minson & Gino, JPSP, 2017"
+  },
+  {
+   "kind": "end",
+   "title": "send this to a friend you talk to often"
+  }
+ ]
+}
