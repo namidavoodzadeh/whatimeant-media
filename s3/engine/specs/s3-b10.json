@@ -1,0 +1,16 @@
+{
+ "id": "s3-b10",
+ "slides": [
+  {"kind": "cover", "title": "3 findings from 1 paper on asking for help", "sub": "(strangers, phones and fundraising) 👉"},
+  {"kind": "fact", "n": "1 · the strangers", "a": "predicted: 20.5", "b": "actual: 10.5",
+   "text": "In Study 1 (42 students), people predicted how many strangers they would have to ask to get five to fill out a questionnaire. Average prediction: 20.5. Average actual: 10.5.",
+   "src": "Flynn & Lake, JPSP, 2008"},
+  {"kind": "fact", "n": "2 · the phone", "a": "predicted: 8.61", "b": "actual: 5.12",
+   "text": "In Study 2 (29 participants), people asked strangers to lend a cell phone or walk them to the gym. Asks predicted: 8.61 on average. Asks actually needed: 5.12.",
+   "src": "Flynn & Lake, JPSP, 2008"},
+  {"kind": "fact", "n": "3 · the donations", "a": "predicted: $48.33", "b": "actual: $63.80",
+   "text": "In Study 3 (91 fundraising volunteers), the average donation people predicted was $48.33. The average they actually got was $63.80.",
+   "src": "Flynn & Lake, JPSP, 2008"},
+  {"kind": "end", "title": "send this to someone who hates asking"}
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "id": "s3-s4",
+ "duration": 16,
+ "theme": "light",
+ "els": [
+  {"k": "hook", "t": 0, "text": "effective communication for new couples"},
+  {"k": "hd", "t": 0, "until": 6.9, "text": "TAKE 1 · without knowing"},
+  {"k": "thread", "t": 0, "until": 6.9, "top": 570, "msgs": [
+    {"from": "me", "t": 0.4, "text": "want to get dinner Sunday?"},
+    {"dots": true, "t": 1.2, "until": 1.9},
+    {"from": "them", "t": 1.9, "text": "maybe"},
+    {"from": "me", "t": 2.6, "text": "totally fine if not!!"},
+    {"from": "me", "t": 3.3, "text": "forget I asked"},
+    {"from": "me", "t": 4.0, "text": "I'm moving to a cabin"}
+  ]},
+  {"k": "cap", "t": 4.8, "until": 6.9, "top": 1290, "text": "me, spiraling 🏔️"},
+  {"k": "hd", "t": 7.0, "text": "TAKE 2 · they’d already told me"},
+  {"k": "card", "t": 7.1, "until": 9.4, "top": 640, "lab": "what they'd told me", "text": "“maybe” from me means yes, I just check my week first. give me until tonight."},
+  {"k": "thread", "t": 9.4, "top": 570, "msgs": [
+    {"from": "me", "t": 9.5, "text": "dinner Sunday? answer by tonight, no rush 🍝"},
+    {"dots": true, "t": 10.3, "until": 10.9},
+    {"from": "them", "t": 10.9, "text": "maybe"},
+    {"from": "them", "t": 11.6, "text": "...checked. yes. 7pm"}
+  ]},
+  {"k": "cap", "t": 12.3, "top": 1240, "text": "same maybe. zero cabin."},
+  {"k": "end", "t": 13.8, "text": "know how they read it\nbefore you send it"},
+  {"k": "lbl", "t": 0, "text": "example"}
+ ]
+}
