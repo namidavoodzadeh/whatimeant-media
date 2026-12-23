@@ -1,2 +1,4 @@
 s3/engine/node_modules/
 s3/engine/out/
+s3/engine/__pycache__/
+s3/engine/music.wav
