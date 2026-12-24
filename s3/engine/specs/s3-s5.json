@@ -1,0 +1,29 @@
+{
+ "id": "s3-s5",
+ "duration": 16,
+ "theme": "light",
+ "els": [
+  {"k": "hook", "t": 0, "text": "effective communication for couples"},
+  {"k": "hd", "t": 0, "until": 6.9, "text": "TAKE 1 · without knowing"},
+  {"k": "thread", "t": 0, "until": 6.9, "top": 570, "msgs": [
+    {"from": "me", "t": 0.4, "text": "we need to decide the holiday thing"},
+    {"dots": true, "t": 1.2, "until": 1.9},
+    {"from": "them", "t": 1.9, "text": "uh oh. which part"},
+    {"from": "them", "t": 2.6, "text": "I'll go wherever. it's fine"},
+    {"from": "them", "t": 3.3, "text": "just send me the verdict"},
+    {"from": "them", "t": 4.0, "text": "I'll pack for both 🎒"}
+  ]},
+  {"k": "cap", "t": 4.8, "until": 6.9, "top": 1340, "text": "me, planning nicely 🎄"},
+  {"k": "hd", "t": 7.0, "text": "TAKE 2 · they’d already told me"},
+  {"k": "card", "t": 7.1, "until": 9.4, "top": 640, "lab": "what they'd told me", "text": "“we need to decide” sounds like a verdict. start with what you're hoping for."},
+  {"k": "thread", "t": 9.4, "top": 570, "msgs": [
+    {"from": "me", "t": 9.5, "text": "I'd love one quiet morning at home. you?"},
+    {"dots": true, "t": 10.3, "until": 10.9},
+    {"from": "them", "t": 10.9, "text": "same! home till noon"},
+    {"from": "them", "t": 11.6, "text": "families after 🎁"}
+  ]},
+  {"k": "cap", "t": 12.3, "top": 1240, "text": "same plan. zero verdict."},
+  {"k": "end", "t": 13.8, "text": "know how they read it\nbefore you send it"},
+  {"k": "lbl", "t": 0, "text": "example"}
+ ]
+}
