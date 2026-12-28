@@ -1,0 +1,113 @@
+{
+ "id": "s3-q8",
+ "duration": 13.4,
+ "theme": "light",
+ "els": [
+  {
+   "k": "hook",
+   "t": 0,
+   "until": 6.6,
+   "text": "what does 'interesting' actually mean? \ud83e\udd14"
+  },
+  {
+   "k": "hd",
+   "t": 0,
+   "until": 6.6,
+   "text": "Today 4:52 PM"
+  },
+  {
+   "k": "thread",
+   "t": 0,
+   "until": 6.6,
+   "top": 560,
+   "msgs": [
+    {
+     "from": "me",
+     "t": 0,
+     "text": "I'm thinking of changing careers in January \ud83c\udf86"
+    },
+    {
+     "dots": true,
+     "t": 0.6,
+     "until": 1.1
+    },
+    {
+     "from": "them",
+     "t": 1.1,
+     "text": "Interesting.",
+     "big": true
+    }
+   ]
+  },
+  {
+   "k": "opts",
+   "t": 1.8,
+   "gap": 0.3,
+   "until": 4.6,
+   "items": [
+    "I'm curious",
+    "I disagree",
+    "I'm worried"
+   ],
+   "top": 930
+  },
+  {
+   "k": "cd",
+   "t": 2.0,
+   "until": 4.6,
+   "text": "pause & pick"
+  },
+  {
+   "k": "cap",
+   "t": 4.6,
+   "until": 6.6,
+   "top": 1100,
+   "text": "they meant:\n\"I'm worried.\""
+  },
+  {
+   "k": "card",
+   "t": 6.6,
+   "until": 8.6,
+   "top": 760,
+   "lab": "what I meant to say:",
+   "text": "I'm worried. Can we talk it through?"
+  },
+  {
+   "k": "hd",
+   "t": 8.6,
+   "text": "same text, with the line I meant"
+  },
+  {
+   "k": "thread",
+   "t": 8.6,
+   "top": 560,
+   "msgs": [
+    {
+     "from": "me",
+     "t": 8.7,
+     "text": "I'm thinking of changing careers in January \ud83c\udf86"
+    },
+    {
+     "from": "them",
+     "t": 9.4,
+     "text": "I'm worried. Can we talk it through?"
+    },
+    {
+     "from": "me",
+     "t": 10.5,
+     "text": "Yes. Coffee Thursday? \u2615"
+    }
+   ]
+  },
+  {
+   "k": "lbl",
+   "t": 0,
+   "text": "example"
+  },
+  {
+   "k": "end",
+   "t": 11.8,
+   "text": "say the line you\nactually mean \ud83d\udc9b"
+  }
+ ]
+}
