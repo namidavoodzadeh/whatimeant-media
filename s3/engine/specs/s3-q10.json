@@ -1,0 +1,11 @@
+{"id":"s3-q10","duration":14.4,"theme":"light","els":[
+{"k":"hook","t":0,"until":5.9,"text":"\"Good for you.\" what's behind it? 🤔"},
+{"k":"hd","t":0,"until":5.9,"text":"Today 7:41 AM"},
+{"k":"thread","t":0,"until":5.9,"top":560,"msgs":[{"from":"me","t":0,"text":"2027 resolution: gym, 3x a week 💪"},{"dots":true,"t":0.5,"until":1.0},{"from":"them","t":1.0,"text":"Good for you.","big":true}]},
+{"k":"opts","t":1.7,"gap":0.3,"until":5.9,"items":["I mean it","I'm a bit jealous","I'm worried you'll quit"],"top":960},
+{"k":"cd","t":1.9,"until":5.9,"text":"pause & pick"},
+{"k":"card","t":5.9,"until":8.3,"top":760,"lab":"what I meant to say:","text":"I'm a bit jealous. Can I join you?"},
+{"k":"hd","t":8.3,"text":"same text, with the line I meant"},
+{"k":"thread","t":8.3,"top":560,"msgs":[{"from":"me","t":8.4,"text":"2027 resolution: gym, 3x a week 💪"},{"from":"them","t":9.0,"text":"I'm a bit jealous. Can I join you?"},{"from":"me","t":9.9,"text":"Saturday, 8 am. Snacks after?"},{"from":"them","t":10.8,"text":"Deal. 🍪"}]},
+{"k":"lbl","t":0,"text":"example"},
+{"k":"end","t":12.2,"text":"say it plainly:\n\"Can I join you?\""}]}
